@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-200 flex flex-col items-center">
+  <header class="bg-no-repeat bg-center h-30 w-full" style="background-image: url(assets/desktop/bg-pattern-header.svg);">
+    <img src="assets/desktop/logo.svg" alt="">
+    <div class="flex items-center gap-3">
+      <img src="assets/desktop/icon-sun.svg" alt="">
+      <div></div>
+      <img src="assets/desktop/icon-moon.svg" alt="">
+    </div>
+    
+    <div class="absolute top-22 rounded-lg items-center px-5 flex right-75 bg-white z-50 h-10 py-7 gap-4">
+      <div class="flex gap-2 items-center">
+        <img class="h-fit" src="assets/desktop/icon-search.svg" alt="">
+        <input class="p-1 data-filter" type="text" placeholder="Filter by title, companies">
+      </div>
+      
+      <div class="flex gap-4 items-center">
+        <img class="h-fit" src="assets/desktop/icon-location.svg" alt="">
+        <input class="p-1 location-input " type="text"  placeholder="Filter by location...">
+      </div>
+      
+      <div>
+        <input class="checkbox" type="checkbox">
+        Fulltime
+      </div>
+      <button class="bg-blue-700 text-white px-4 py-1 rounded-md">Search</button>
+    </div>
+    
+    
+
+  </header>
+  <section class="grid grid-cols-3 gap-x-6 mt-10 gap-y-12 px-30 w-full">
+      
+
+
+    </section>
+  <script src="script.js">
+    
+  </script>
+</body>
+</html>
